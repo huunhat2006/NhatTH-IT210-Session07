@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Thành công</title>
+</head>
+<body>
+<h2> Cập nhật thành công!</h2>
+<p>Tên nhà hàng: <span th:text="${restaurantProfile.name}"></span></p>
+<p>Số điện thoại: <span th:text="${restaurantProfile.phone}"></span></p>
+<p>Trạng thái:
+    <span th:text="${restaurantProfile.active} ? 'Đang mở cửa' : 'Đang đóng cửa'"></span>
+</p>
+<a th:href="@{/merchant/profile}">Quay lại</a>
+</body>
+</html>
